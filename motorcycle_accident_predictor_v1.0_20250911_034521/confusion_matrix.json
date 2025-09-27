@@ -1,0 +1,40 @@
+{
+  "confusion_matrix": [
+    [
+      64,
+      6,
+      3,
+      2
+    ],
+    [
+      1,
+      678,
+      1,
+      13
+    ],
+    [
+      5,
+      1,
+      6,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      335
+    ]
+  ],
+  "class_names": [
+    "Accident",
+    "Normal_Riding",
+    "Reckless_Aggressive",
+    "Zigzag_Weaving"
+  ],
+  "safety_analysis": {
+    "correctly_detected_accidents": 64,
+    "missed_accidents": 11,
+    "false_alarms": 6,
+    "miss_rate_percent": 14.666666666666666
+  }
+}

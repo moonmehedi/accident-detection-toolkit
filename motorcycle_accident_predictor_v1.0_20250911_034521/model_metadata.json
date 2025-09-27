@@ -1,0 +1,96 @@
+{
+  "model_info": {
+    "name": "Random Forest (Class Weights)",
+    "type": "RandomForestClassifier",
+    "version": "1.0",
+    "created_date": "2025-09-11T03:45:21.462190",
+    "training_samples": 4500,
+    "test_samples": 1125,
+    "features_count": 19
+  },
+  "performance_metrics": {
+    "overall_accuracy": 0.9626666666666667,
+    "macro_f1": 0.8422967970198476,
+    "weighted_f1": 0.9621025190309119,
+    "class_metrics": {
+      "Accident": {
+        "precision": 0.9142857142857143,
+        "recall": 0.8533333333333334,
+        "f1": 0.8827586206896552,
+        "support": 75
+      },
+      "Normal_Riding": {
+        "precision": 0.9755395683453237,
+        "recall": 0.9783549783549783,
+        "f1": 0.9769452449567724,
+        "support": 693
+      },
+      "Reckless_Aggressive": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "support": 12
+      },
+      "Zigzag_Weaving": {
+        "precision": 0.9571428571428572,
+        "recall": 0.9710144927536232,
+        "f1": 0.9640287769784173,
+        "support": 345
+      }
+    }
+  },
+  "feature_names": [
+    "accel_momentum",
+    "accel_volatility",
+    "accel_peak_ratio",
+    "angular_chaos",
+    "angular_instability",
+    "speed_deceleration",
+    "speed_jerk_intensity",
+    "lateral_oscillation",
+    "yaw_change_frequency",
+    "roll_amplitude",
+    "extreme_event_count",
+    "motion_smoothness",
+    "velocity_coherence",
+    "temporal_acceleration_gradient",
+    "sensor_synchrony_index",
+    "window_start_time",
+    "window_end_time",
+    "window_size",
+    "collision_in_window"
+  ],
+  "class_names": [
+    "Accident",
+    "Normal_Riding",
+    "Reckless_Aggressive",
+    "Zigzag_Weaving"
+  ],
+  "sliding_window_config": {
+    "window_size": 100,
+    "window_duration_seconds": 2.0,
+    "stride": 10,
+    "sampling_rate_hz": 50
+  },
+  "carla_integration": {
+    "input_sensors": [
+      "ax_g",
+      "ay_g",
+      "az_g",
+      "gx_dps",
+      "gy_dps",
+      "gz_dps",
+      "totalG",
+      "totalGyr",
+      "speedX",
+      "speedY",
+      "speedZ",
+      "speedMag",
+      "pitch",
+      "roll",
+      "yaw"
+    ],
+    "prediction_frequency_hz": 50,
+    "deployment_ready": true
+  }
+}

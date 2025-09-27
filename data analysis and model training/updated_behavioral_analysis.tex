@@ -1,0 +1,43 @@
+\subsection{Behavioral Pattern Analysis}
+
+\subsubsection{Normal Riding Characteristics}
+Our analysis revealed that normal riding exhibits consistent sensor signatures with stable, controlled motion patterns:
+\begin{itemize}
+    \item Low acceleration variance (0.2510 ± 0.5265g) indicating smooth, gradual acceleration and braking without sudden jolts
+    \item Controlled rotational activity (7.14 ± 16.84°/s) representing gentle turning maneuvers typical of safe motorcycle operation
+    \item Minimal lateral movement (speedY std: 24.1054 m/s) showing preference for straight-line travel with limited weaving
+    \item Gradual speed changes (0.2676 ± 0.6347 m/s per timestep) demonstrating smooth throttle control and progressive acceleration/deceleration
+    \item Stable yaw behavior (gz\_dps std: 13.45°/s) confirming predictable steering inputs without erratic movements
+\end{itemize}
+
+\subsubsection{Reckless/Aggressive Patterns}
+Aggressive riding behaviors demonstrated significantly higher sensor values across all metrics, indicating high-risk motorcycle operation:
+\begin{itemize}
+    \item Elevated G-forces (2.8387 ± 11.9350g, max: 160.54g) showing aggressive acceleration, hard braking, and sharp cornering maneuvers
+    \item Increased rotational intensity (59.96 ± 213.14°/s, max: 251.1°/s at 95th percentile) indicating rapid directional changes and aggressive steering inputs
+    \item Higher speed variability (69.37 ± 47.46 m/s, max: 176.80 m/s) demonstrating excessive velocities well beyond safe operating ranges
+    \item Rapid acceleration/braking patterns (1.0235 ± 2.6683 m/s per timestep) showing abrupt throttle and brake applications
+    \item 5.0\% of samples exceeded the 95th percentile threshold, confirming frequent extreme behavioral events
+\end{itemize}
+
+\subsubsection{Zigzag/Weaving Signatures}
+Weaving behavior exhibited distinctive oscillatory patterns with characteristic lateral motion signatures:
+\begin{itemize}
+    \item High lateral speed variations (speedY std: 35.5481 m/s) representing the primary signature of side-to-side weaving motion
+    \item Bidirectional yaw rate patterns (gz\_dps std: 42.66°/s) showing alternating left-right steering inputs characteristic of zigzag trajectories
+    \item Frequent directional changes (yaw change rate: 2.4439 ± 21.1441 rad/step) indicating rapid steering corrections during lane changes
+    \item Estimated weaving frequency of 1.32 Hz with 0.76-second oscillation periods, demonstrating rhythmic lateral movement patterns
+    \item Moderate forward speed (48.41 ± 24.35 m/s) showing controlled weaving rather than chaotic motion
+    \item Lateral oscillation amplitude of 18.370 m/s confirming significant side-to-side movement during weaving maneuvers
+\end{itemize}
+
+\subsubsection{Accident Event Analysis}
+Accident scenarios showed extreme sensor responses far exceeding normal operational ranges, indicating catastrophic loss of vehicle control:
+\begin{itemize}
+    \item Maximum total acceleration of 160.54g representing severe impact forces during collision events
+    \item Extreme angular rates (max: 2516.9°/s) indicating violent tumbling and spinning motion after impact
+    \item Sudden velocity changes (max: 164.45 m/s per step) showing instantaneous speed reduction during collision
+    \item 18.2\% of samples (2574 events) exceeded 2g threshold compared to minimal occurrences in normal riding, confirming the severity of accident dynamics
+    \item Mean acceleration during accidents (3.06 ± 10.68g) significantly higher than normal riding baseline
+    \item Total angular rate averaging 70.2 ± 195.9°/s demonstrating loss of rotational stability and control
+\end{itemize}

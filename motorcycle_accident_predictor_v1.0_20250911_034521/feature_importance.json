@@ -1,0 +1,86 @@
+{
+  "features": [
+    "accel_momentum",
+    "accel_volatility",
+    "accel_peak_ratio",
+    "angular_chaos",
+    "angular_instability",
+    "speed_deceleration",
+    "speed_jerk_intensity",
+    "lateral_oscillation",
+    "yaw_change_frequency",
+    "roll_amplitude",
+    "extreme_event_count",
+    "motion_smoothness",
+    "velocity_coherence",
+    "temporal_acceleration_gradient",
+    "sensor_synchrony_index",
+    "window_start_time",
+    "window_end_time",
+    "window_size",
+    "collision_in_window"
+  ],
+  "importances": [
+    0.07797669366478317,
+    0.044518965066859505,
+    0.02901661191198948,
+    0.07840948676724771,
+    0.05691526071002968,
+    0.026715374390633557,
+    0.10280440588302073,
+    0.02344813647321781,
+    0.056419828098662965,
+    0.06579307472397385,
+    0.01243877640431908,
+    0.10810867215726992,
+    0.02625515803864308,
+    0.018364022994362992,
+    0.012614154069107236,
+    0.09793172870911489,
+    0.09536709881997733,
+    0.0,
+    0.06690255111678718
+  ],
+  "top_10_features": [
+    {
+      "feature": "motion_smoothness",
+      "importance": 0.10810867215726992
+    },
+    {
+      "feature": "speed_jerk_intensity",
+      "importance": 0.10280440588302073
+    },
+    {
+      "feature": "window_start_time",
+      "importance": 0.09793172870911489
+    },
+    {
+      "feature": "window_end_time",
+      "importance": 0.09536709881997733
+    },
+    {
+      "feature": "angular_chaos",
+      "importance": 0.07840948676724771
+    },
+    {
+      "feature": "accel_momentum",
+      "importance": 0.07797669366478317
+    },
+    {
+      "feature": "collision_in_window",
+      "importance": 0.06690255111678718
+    },
+    {
+      "feature": "roll_amplitude",
+      "importance": 0.06579307472397385
+    },
+    {
+      "feature": "angular_instability",
+      "importance": 0.05691526071002968
+    },
+    {
+      "feature": "yaw_change_frequency",
+      "importance": 0.056419828098662965
+    }
+  ]
+}
