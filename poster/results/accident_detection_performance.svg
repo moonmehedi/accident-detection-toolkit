@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1050" viewBox="0 0 1800 1050">
+  <defs>
+    <style>
+      .title{font:800 54px Arial,sans-serif;fill:#123d2c}.sub{font:400 25px Arial,sans-serif;fill:#53675d}
+      .label{font:700 23px Arial,sans-serif;fill:#263a30}.axis{font:400 20px Arial,sans-serif;fill:#64766d}
+      .value{font:700 17px Arial,sans-serif;fill:#263a30}.note{font:700 22px Arial,sans-serif;fill:#9b2931}
+    </style>
+  </defs>
+  <rect width="1800" height="1050" rx="28" fill="#fff"/>
+  <rect width="1800" height="14" rx="7" fill="#d52b35"/>
+  <text x="900" y="80" text-anchor="middle" class="title">ACCIDENT-DETECTION PERFORMANCE</text>
+  <text x="900" y="120" text-anchor="middle" class="sub">Safety-critical precision, recall and F1 comparison</text>
+
+  <rect x="650" y="155" width="24" height="24" rx="4" fill="#0b6846"/><text x="685" y="175" class="axis">Precision</text>
+  <rect x="820" y="155" width="24" height="24" rx="4" fill="#d52b35"/><text x="855" y="175" class="axis">Recall</text>
+  <rect x="965" y="155" width="24" height="24" rx="4" fill="#e49a32"/><text x="1000" y="175" class="axis">Accident F1</text>
+
+  <g stroke="#dce7e1" stroke-width="2">
+    <line x1="430" y1="215" x2="430" y2="910"/><line x1="664" y1="215" x2="664" y2="910"/>
+    <line x1="898" y1="215" x2="898" y2="910"/><line x1="1132" y1="215" x2="1132" y2="910"/>
+    <line x1="1366" y1="215" x2="1366" y2="910"/><line x1="1600" y1="215" x2="1600" y2="910"/>
+  </g>
+  <g class="axis" text-anchor="middle">
+    <text x="430" y="945">0%</text><text x="664" y="945">20%</text><text x="898" y="945">40%</text>
+    <text x="1132" y="945">60%</text><text x="1366" y="945">80%</text><text x="1600" y="945">100%</text>
+  </g>
+
+  <rect x="50" y="228" width="350" height="102" rx="14" fill="#fff1f1"/>
+  <text x="400" y="284" text-anchor="end" class="label">Random Forest (Class Weights)</text>
+  <rect x="430" y="240" width="1069" height="22" rx="6" fill="#0b6846"/><text x="1509" y="257" class="value">91.4%</text>
+  <rect x="430" y="268" width="998" height="22" rx="6" fill="#d52b35"/><text x="1438" y="285" class="value">85.3%</text>
+  <rect x="430" y="296" width="1033" height="22" rx="6" fill="#e49a32"/><text x="1473" y="313" class="value">88.3%</text>
+
+  <text x="400" y="406" text-anchor="end" class="label">Gradient Boosting (Class Weights)</text>
+  <rect x="430" y="350" width="1018" height="22" rx="6" fill="#0b6846"/><text x="1458" y="367" class="value">87.0%</text>
+  <rect x="430" y="378" width="1045" height="22" rx="6" fill="#d52b35"/><text x="1485" y="395" class="value">89.3%</text>
+  <rect x="430" y="406" width="1032" height="22" rx="6" fill="#e49a32"/><text x="1472" y="423" class="value">88.2%</text>
+
+  <text x="400" y="516" text-anchor="end" class="label">Random Forest (SMOTE)</text>
+  <rect x="430" y="472" width="956" height="22" rx="6" fill="#0b6846"/><text x="1396" y="489" class="value">81.7%</text>
+  <rect x="430" y="500" width="1045" height="22" rx="6" fill="#d52b35"/><text x="1485" y="517" class="value">89.3%</text>
+  <rect x="430" y="528" width="999" height="22" rx="6" fill="#e49a32"/><text x="1439" y="545" class="value">85.4%</text>
+
+  <text x="400" y="638" text-anchor="end" class="label">SVM (Class Weights + Scaling)</text>
+  <rect x="430" y="594" width="945" height="22" rx="6" fill="#0b6846"/><text x="1385" y="611" class="value">80.8%</text>
+  <rect x="430" y="622" width="983" height="22" rx="6" fill="#d52b35"/><text x="1423" y="639" class="value">84.0%</text>
+  <rect x="430" y="650" width="964" height="22" rx="6" fill="#e49a32"/><text x="1404" y="667" class="value">82.4%</text>
+
+  <text x="400" y="760" text-anchor="end" class="label">Balanced Random Forest</text>
+  <rect x="430" y="716" width="832" height="22" rx="6" fill="#0b6846"/><text x="1272" y="733" class="value">71.1%</text>
+  <rect x="430" y="744" width="921" height="22" rx="6" fill="#d52b35"/><text x="1361" y="761" class="value">78.7%</text>
+  <rect x="430" y="772" width="874" height="22" rx="6" fill="#e49a32"/><text x="1314" y="789" class="value">74.7%</text>
+
+  <text x="400" y="882" text-anchor="end" class="label">Logistic Regression (SMOTE)</text>
+  <rect x="430" y="838" width="152" height="22" rx="6" fill="#0b6846"/><text x="592" y="855" class="value">13.0%</text>
+  <rect x="430" y="866" width="998" height="22" rx="6" fill="#d52b35"/><text x="1438" y="883" class="value">85.3%</text>
+  <rect x="430" y="894" width="263" height="22" rx="6" fill="#e49a32"/><text x="703" y="911" class="value">22.5%</text>
+
+  <rect x="430" y="975" width="1170" height="48" rx="14" fill="#fff1f1"/>
+  <text x="1015" y="1007" text-anchor="middle" class="note">Class-weighted Random Forest provides the best accident precision and F1 balance.</text>
+</svg>

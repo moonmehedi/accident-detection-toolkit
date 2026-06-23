@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1200" viewBox="0 0 2200 1200">
+  <defs>
+    <style>
+      .label{font:700 38px Arial,sans-serif;fill:#263a30}
+      .axis{font:400 31px Arial,sans-serif;fill:#64766d}
+      .value{font:800 32px Arial,sans-serif;fill:#263a30}
+    </style>
+  </defs>
+  <rect width="2200" height="1200" fill="#fff"/>
+
+  <!-- Plot begins at x=650, ends at x=2000 -->
+  <g stroke="#dce7e1" stroke-width="3">
+    <line x1="650" y1="40" x2="650" y2="1080"/>
+    <line x1="920" y1="40" x2="920" y2="1080"/>
+    <line x1="1190" y1="40" x2="1190" y2="1080"/>
+    <line x1="1460" y1="40" x2="1460" y2="1080"/>
+    <line x1="1730" y1="40" x2="1730" y2="1080"/>
+    <line x1="2000" y1="40" x2="2000" y2="1080"/>
+  </g>
+
+  <!-- Random Forest class weights -->
+  <text x="610" y="129" text-anchor="end" class="label">Random Forest (Class Weights)</text>
+  <rect x="650" y="68" width="1300" height="32" rx="8" fill="#0b6846"/><text x="1968" y="96" class="value">96.3%</text>
+  <rect x="650" y="108" width="1137" height="32" rx="8" fill="#e49a32"/><text x="1805" y="136" class="value">84.2%</text>
+  <rect x="650" y="148" width="1299" height="32" rx="8" fill="#299267"/><text x="1967" y="176" class="value">96.2%</text>
+
+  <!-- Gradient Boosting -->
+  <text x="610" y="309" text-anchor="end" class="label">Gradient Boosting (Class Weights)</text>
+  <rect x="650" y="248" width="1310" height="32" rx="8" fill="#0b6846"/><text x="1978" y="276" class="value">97.0%</text>
+  <rect x="650" y="288" width="1192" height="32" rx="8" fill="#e49a32"/><text x="1860" y="316" class="value">88.3%</text>
+  <rect x="650" y="328" width="1310" height="32" rx="8" fill="#299267"/><text x="1978" y="356" class="value">97.0%</text>
+
+  <!-- Random Forest SMOTE -->
+  <text x="610" y="489" text-anchor="end" class="label">Random Forest (SMOTE)</text>
+  <rect x="650" y="428" width="1239" height="32" rx="8" fill="#0b6846"/><text x="1907" y="456" class="value">91.8%</text>
+  <rect x="650" y="468" width="1092" height="32" rx="8" fill="#e49a32"/><text x="1760" y="496" class="value">80.9%</text>
+  <rect x="650" y="508" width="1242" height="32" rx="8" fill="#299267"/><text x="1910" y="536" class="value">92.0%</text>
+
+  <!-- SVM -->
+  <text x="610" y="669" text-anchor="end" class="label">SVM (Class Weights + Scaling)</text>
+  <rect x="650" y="608" width="1230" height="32" rx="8" fill="#0b6846"/><text x="1898" y="636" class="value">91.1%</text>
+  <rect x="650" y="648" width="987" height="32" rx="8" fill="#e49a32"/><text x="1655" y="676" class="value">73.1%</text>
+  <rect x="650" y="688" width="1245" height="32" rx="8" fill="#299267"/><text x="1913" y="716" class="value">92.2%</text>
+
+  <!-- Balanced RF -->
+  <text x="610" y="849" text-anchor="end" class="label">Balanced Random Forest</text>
+  <rect x="650" y="788" width="1180" height="32" rx="8" fill="#0b6846"/><text x="1848" y="816" class="value">87.4%</text>
+  <rect x="650" y="828" width="946" height="32" rx="8" fill="#e49a32"/><text x="1614" y="856" class="value">70.1%</text>
+  <rect x="650" y="868" width="1203" height="32" rx="8" fill="#299267"/><text x="1871" y="896" class="value">89.1%</text>
+
+  <!-- Logistic Regression -->
+  <text x="610" y="1029" text-anchor="end" class="label">Logistic Regression (SMOTE)</text>
+  <rect x="650" y="968" width="694" height="32" rx="8" fill="#0b6846"/><text x="1362" y="996" class="value">51.4%</text>
+  <rect x="650" y="1008" width="508" height="32" rx="8" fill="#e49a32"/><text x="1176" y="1036" class="value">37.6%</text>
+  <rect x="650" y="1048" width="814" height="32" rx="8" fill="#299267"/><text x="1482" y="1076" class="value">60.3%</text>
+
+  <g text-anchor="middle" class="axis">
+    <text x="650" y="1140">0%</text><text x="920" y="1140">20%</text><text x="1190" y="1140">40%</text>
+    <text x="1460" y="1140">60%</text><text x="1730" y="1140">80%</text><text x="2000" y="1140">100%</text>
+  </g>
+</svg>

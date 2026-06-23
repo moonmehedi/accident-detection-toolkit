@@ -1,0 +1,145 @@
+What specific problem are you solving?
+Maximum 40 words
+
+Motorcycle crashes are a major global safety problem. WHO reports 1.19 million road deaths yearly, and 21% are riders of motorcycles, scooters, and motorized three-wheelers. We are building an AI-powered app that predict accidents, detects accidents, and quickly contacts emergency services with location.
+
+
+Why is this problem important?
+Who is affected and what is the impact?
+Maximum 120 words
+
+Motorcycle crashes affect riders, passengers, families, pedestrians, and other road users. In Bangladesh, many motorcycle users are young riders, students, delivery workers, and ride-sharing drivers. A single crash can create permanent injury, death, financial loss, and lifelong trauma for families.
+
+Recent Road Safety Foundation reporting for Bangladesh showed that motorcycle-related fatalities were about 35.76% of total road accident deaths in 2024. This shows that motorcycle safety is not a small issue. Many crashes happen because of overspeeding, sudden lane changes, risky overtaking, and delayed emergency response. Our goal is to reduce preventable crashes by warning riders early and helping families or emergency services respond quickly when an accident happens.
+
+
+Who are your target users?
+Be specific about user type and context.
+Maximum 40 words
+
+Our target users are:
+
+- Motorcycle and mobility companies: Honda, Yamaha, Bajaj, TVS, Hero, Suzuki, and local motorcycle sellers who want to add smart safety features to bikes.
+- Ride-sharing, delivery, and fleet services: Pathao, Uber Moto, Shohoz, OBHAI, foodpanda riders, Pathao Food riders, courier services, and companies managing many motorcycles.
+- Individual customers: daily motorcycle riders, students, delivery riders, parents of young riders, and families who want accident alerts and safer riding behavior.
+
+
+What existing solutions currently address this problem?
+Maximum 50 words
+
+Existing solutions include:
+
+- BMW Motorrad Intelligent eCall and Bosch Help Connect: detect accidents and send location/emergency alerts after a crash.
+- Bosch ARAS and premium bikes like Ducati Multistrada V4, Kawasaki Ninja H2 SX, and Yamaha Tracer 9 GT+: provide radar-based features such as adaptive cruise control, blind-spot detection, and forward collision warning.
+- Apps and IoT trackers such as Detecht, REALRIDER SOS, and GeoRide: provide crash detection, GPS tracking, anti-theft alerts, and emergency contact notification.
+
+The gap is that most solutions are after-crash, expensive, or premium-bike focused. They do not offer low-cost AI prediction of harmful riding behavior before a crash.
+
+
+Why are existing solutions insufficient?
+What limitations or gaps exist?
+Maximum 120 words
+
+Existing solutions are useful, but they leave three important gaps:
+
+- They are mostly reactive. Crash alert apps and eCall systems help after an accident, but they do not warn the rider when harmful riding behavior is developing.
+- They are often expensive. Radar, ARAS, ABS, traction control, and premium safety features are mainly found in high-end motorcycles, not the low- and middle-cost bikes most riders use.
+- They do not understand rider behavior deeply. Many systems track speed, GPS, or impact, but they do not use AI to learn patterns like restless riding, repeated risky overtaking, unstable movement, or dangerous lane changes.
+
+Our gap is a low-cost AI safety layer that can work through a phone or simple IoT device and warn before a crash.
+
+
+What are you building?
+Describe your product clearly and concisely.
+Maximum 120 words
+
+We are building an AI-powered motorcycle safety assistant. It uses sensor data such as speed, acceleration, gyroscope, GPS, roll, pitch, and yaw to detect risky riding patterns in real time. It can warn the rider when it detects overspeeding, sudden movement, aggressive overtaking, or unstable riding. If a crash happens, it can detect the accident and send location alerts to emergency contacts.
+
+The system can run in two ways:
+- As a mobile app using phone sensors, with no extra hardware cost.
+- As an IoT device using ESP32, IMU sensor such as MPU9250, GPS module, buzzer, power unit, and optional GSM module. A prototype can be built at low cost, and mass production can reduce the price further.
+
+
+What makes your solution different or better?
+Focus on innovation and advantage.
+Maximum 120 words
+
+Our solution is different because it focuses on prevention, not only crash response. Instead of waiting for an accident, the AI studies riding behavior in real time and gives early warnings.
+
+The key innovation is how we handle the data problem. Real accident data is rare, sensitive, and expensive to collect. To solve this, we first generated riding and accident-like data in the CARLA simulation environment. We cleaned, scaled, and processed the data so it could match real-world sensor behavior. Then we collected real motorcycle data and fine-tuned the model.
+
+This approach lets us train an AI model even when real crash data is limited. It also makes the system affordable enough for phones and TinyML-enabled microcontrollers.
+
+
+How is AI or intelligent decision-making central to your solution?
+Maximum 120 words
+
+AI is the core of the solution. The system receives time-series data from sensors, including acceleration, speed, gyroscope, GPS, roll, pitch, and yaw. The model analyzes how these values change over time and identifies patterns that may indicate risky riding.
+
+For example, a single turn may not be dangerous, but repeated sudden acceleration, sharp movement, and unstable direction changes can show restless or unsafe riding. The AI can detect these patterns and warn the rider before the situation becomes more dangerous.
+
+The same intelligent model also helps detect possible accidents by identifying abnormal impact, sudden stop, fall, or unusual motion after a crash.
+
+
+If AI is removed, what key functionality is lost?
+Maximum 40 words
+
+Without AI, the system loses its ability to understand complex riding patterns. It may detect simple speed limits or sudden impact, but it cannot reliably identify risky behavior such as aggressive overtaking, restless riding, or unstable lane changes.
+
+
+Describe one real-world scenario where your product will be used.
+Maximum 150 words
+
+Without our product: A young boy, the only child of his parents, receives a motorcycle because his family loves him and wants him to be happy. One day, he rides with a friend and starts reckless riding. No one can stop him in time. He crashes with an auto carrying a family. The boy dies or is badly injured. The auto falls beside the road, a small child is killed, and the husband is thrown onto the road. The wife waits for her husband to save her and their child, not knowing he is also unconscious. Local people try to help, but the ambulance call is delayed. A family that was happy minutes ago is destroyed.
+
+With our product: The app detects reckless riding early and warns him to slow down. Even if the crash happens, it detects the accident and sends location alerts to parents and emergency services.
+
+
+What will you build within 8 to 10 weeks?
+Be specific about features and functionality.
+Maximum 120 words
+
+Within 8 to 10 weeks, I will build an initial mobile application prototype. The app will collect real-time riding data from phone sensors, process the data, and detect risky riding patterns such as overspeeding, sudden movement, unstable riding, and aggressive behavior.
+
+The prototype will include:
+- Real-time sensor data collection.
+- AI-based riding pattern detection.
+- Rider warning through sound, vibration, or on-screen alert.
+- Basic accident detection.
+- Emergency contact alert with location.
+- A dashboard or log showing riding behavior.
+
+I will also prepare a video demonstration using real or controlled riding data. If time and budget allow, I will build a separate IoT prototype using a microcontroller and sensors.
+
+
+What will you demonstrate at BEAR Summit 2026?
+Maximum 50 words
+
+I will demonstrate a working mobile prototype that detects risky motorcycle riding in real time, warns the rider, and sends an emergency alert after accident detection. I will also show a recorded riding demo, model results, and, if ready, an IoT device prototype with sensors.
+
+
+
+If you have already built something, briefly describe what exists today.
+Maximum 80 words
+
+
+We have built an initial simulation-based AI model and trained it in a virtual riding environment. We are now fine-tuning it for real-world motorcycle data. We have also developed an early prototype. The included YouTube video shows how we collected data, trained the model, and tested how the system works in simulation.
+
+
+
+
+
+
+
+
+
+
+Do you currently have a working prototype?
+
+Yes. We currently have an early working prototype based on simulation data and model testing. It can demonstrate the core idea: collecting riding data, analyzing risky patterns, and showing how warnings or accident detection can work. We are improving it with real-world motorcycle data.
+
+
+
+
+
+

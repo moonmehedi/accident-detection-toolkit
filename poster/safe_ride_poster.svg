@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2480" height="3508" viewBox="0 0 2480 3508">
+  <defs>
+    <style>
+      .title { font-family: "Noto Sans", Arial, sans-serif; font-size: 118px; font-weight: 800; fill: #123d2c; }
+      .subtitle { font-family: "Noto Sans", Arial, sans-serif; font-size: 39px; font-weight: 600; fill: #33443d; }
+      .team { font-family: "Noto Sans", Arial, sans-serif; font-size: 29px; font-weight: 700; fill: #17231e; }
+      .affil { font-family: "Noto Sans", Arial, sans-serif; font-size: 25px; font-weight: 400; fill: #405249; }
+      .section { font-family: "Noto Sans", Arial, sans-serif; font-size: 45px; font-weight: 800; fill: #123d2c; }
+      .body { font-family: "Noto Sans", Arial, sans-serif; font-size: 29px; font-weight: 400; fill: #26342d; }
+      .body-bold { font-family: "Noto Sans", Arial, sans-serif; font-size: 29px; font-weight: 700; fill: #18271f; }
+      .small { font-family: "Noto Sans", Arial, sans-serif; font-size: 23px; font-weight: 400; fill: #4e6057; }
+      .small-bold { font-family: "Noto Sans", Arial, sans-serif; font-size: 23px; font-weight: 700; fill: #263a30; }
+      .metric { font-family: "Noto Sans", Arial, sans-serif; font-size: 61px; font-weight: 800; fill: #0c6846; }
+      .metric-label { font-family: "Noto Sans", Arial, sans-serif; font-size: 23px; font-weight: 650; fill: #344a3e; }
+      .flow-title { font-family: "Noto Sans", Arial, sans-serif; font-size: 28px; font-weight: 800; fill: #123d2c; }
+      .flow-text { font-family: "Noto Sans", Arial, sans-serif; font-size: 21px; font-weight: 400; fill: #33443d; }
+      .white { fill: #ffffff; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#299267"/>
+    </marker>
+  </defs>
+
+  <rect width="2480" height="3508" fill="#ffffff"/>
+  <rect x="0" y="0" width="2480" height="24" fill="#0c6846"/>
+  <rect x="0" y="24" width="2480" height="9" fill="#d52b35"/>
+
+  <!-- Header -->
+  <rect x="86" y="70" width="245" height="145" rx="16" fill="#ffffff" stroke="#b5c8be" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="208" y="132" text-anchor="middle" class="small-bold">LOGO</text>
+  <text x="208" y="165" text-anchor="middle" class="small">PLACEHOLDER</text>
+
+  <text x="1240" y="145" text-anchor="middle" class="title">SAFE RIDE</text>
+  <text x="1240" y="207" text-anchor="middle" class="subtitle">AI-powered motorcycle accident prediction, detection &amp; emergency response</text>
+  <text x="1240" y="269" text-anchor="middle" class="team">MEHEDI HASAN MOON · ARIFUL KHAN · KABBO SARKAR · M. AKHTARUZZAMAN (MENTOR)</text>
+  <text x="1240" y="312" text-anchor="middle" class="affil">Department of Computer Science and Engineering, Military Institute of Science and Technology, Dhaka</text>
+  <text x="1240" y="351" text-anchor="middle" class="affil">Quantum Robotics and Automatic Research Group (QRARG), Bangladesh</text>
+  <line x1="86" y1="391" x2="2394" y2="391" stroke="#d7e3dc" stroke-width="4"/>
+
+  <!-- Row 1 -->
+  <rect x="86" y="435" width="1115" height="635" rx="24" fill="#f7faf8" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="130" y="505" class="section">INTRODUCTION</text>
+  <rect x="130" y="535" width="940" height="102" rx="18" fill="#e8f4ed"/>
+  <text x="165" y="578" class="body-bold">Safe Ride is an affordable, prevention-first safety layer for motorcycles.</text>
+  <text x="165" y="617" class="body">It learns riding patterns, warns before danger, and sends GPS-based SOS alerts.</text>
+
+  <text x="130" y="698" class="section">BANGLADESH PROBLEM</text>
+  <circle cx="149" cy="754" r="10" fill="#d52b35"/><text x="178" y="764" class="body"><tspan class="body-bold">35.76% of road deaths</tspan> reported in 2024 involved motorcycles.</text>
+  <circle cx="149" cy="817" r="10" fill="#d52b35"/><text x="178" y="827" class="body">Motorcycles are the <tspan class="body-bold">largest single fatality category</tspan>.</text>
+  <circle cx="149" cy="880" r="10" fill="#d52b35"/><text x="178" y="890" class="body">Young riders, students, delivery workers and families carry the impact.</text>
+  <circle cx="149" cy="943" r="10" fill="#d52b35"/><text x="178" y="953" class="body">Risky riding, delayed response and extreme heat compound the danger.</text>
+  <text x="130" y="1018" class="small">Source: Road Safety Foundation 2024 figure cited in the project brief.</text>
+
+  <rect x="1279" y="435" width="1115" height="635" rx="24" fill="#ffffff" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="1323" y="505" class="section">PROBLEM STATEMENT</text>
+  <text x="1323" y="562" class="body">Most affordable safety tools react <tspan class="body-bold">after a crash</tspan>. Safe Ride aims to</text>
+  <text x="1323" y="603" class="body">identify unstable, aggressive or weaving behavior early enough to warn</text>
+  <text x="1323" y="644" class="body">the rider, while still providing rapid location alerts after an impact.</text>
+
+  <text x="1323" y="724" class="section">RESEARCH GAP</text>
+  <rect x="1323" y="758" width="1026" height="246" rx="18" fill="#fff7f2" stroke="#f2d4c3" stroke-width="2"/>
+  <text x="1360" y="810" class="body-bold">Existing solutions are often:</text>
+  <text x="1360" y="858" class="body">1. Reactive, using fixed impact thresholds that confuse bumps and turns.</text>
+  <text x="1360" y="906" class="body">2. Expensive, premium-bike focused, or dependent on cloud connectivity.</text>
+  <text x="1360" y="954" class="body">3. Missing an integrated view of behavior, heat, health and emergency response.</text>
+  <text x="1323" y="1042" class="small-bold">Bangladesh opportunity: add rider-level AI as modern traffic systems expand.</text>
+
+  <!-- Methodology -->
+  <rect x="86" y="1110" width="2308" height="560" rx="24" fill="#f7faf8" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="130" y="1180" class="section">METHODOLOGY</text>
+  <text x="130" y="1225" class="small">A simulation-to-reality pipeline built for scarce and sensitive real-crash data.</text>
+
+  <g>
+    <rect x="130" y="1285" width="360" height="260" rx="24" fill="#ffffff" stroke="#a9cbbc" stroke-width="4"/>
+    <circle cx="310" cy="1340" r="34" fill="#e8f4ed"/><text x="310" y="1350" text-anchor="middle" class="flow-title">1</text>
+    <text x="310" y="1410" text-anchor="middle" class="flow-title">CARLA SIMULATION</text>
+    <text x="310" y="1455" text-anchor="middle" class="flow-text">150,963 sensor readings</text>
+    <text x="310" y="1488" text-anchor="middle" class="flow-text">4 riding behavior classes</text>
+
+    <line x1="510" y1="1415" x2="590" y2="1415" stroke="#299267" stroke-width="8" marker-end="url(#arrow)"/>
+    <rect x="610" y="1285" width="360" height="260" rx="24" fill="#ffffff" stroke="#a9cbbc" stroke-width="4"/>
+    <circle cx="790" cy="1340" r="34" fill="#e8f4ed"/><text x="790" y="1350" text-anchor="middle" class="flow-title">2</text>
+    <text x="790" y="1410" text-anchor="middle" class="flow-title">SENSOR FUSION</text>
+    <text x="790" y="1455" text-anchor="middle" class="flow-text">50 Hz IMU + GPS + speed</text>
+    <text x="790" y="1488" text-anchor="middle" class="flow-text">roll · pitch · yaw · G-force</text>
+
+    <line x1="990" y1="1415" x2="1070" y2="1415" stroke="#299267" stroke-width="8" marker-end="url(#arrow)"/>
+    <rect x="1090" y="1285" width="360" height="260" rx="24" fill="#ffffff" stroke="#a9cbbc" stroke-width="4"/>
+    <circle cx="1270" cy="1340" r="34" fill="#e8f4ed"/><text x="1270" y="1350" text-anchor="middle" class="flow-title">3</text>
+    <text x="1270" y="1410" text-anchor="middle" class="flow-title">FEATURE ENGINEERING</text>
+    <text x="1270" y="1455" text-anchor="middle" class="flow-text">2-second sliding windows</text>
+    <text x="1270" y="1488" text-anchor="middle" class="flow-text">15 physics-based features</text>
+
+    <line x1="1470" y1="1415" x2="1550" y2="1415" stroke="#299267" stroke-width="8" marker-end="url(#arrow)"/>
+    <rect x="1570" y="1285" width="360" height="260" rx="24" fill="#ffffff" stroke="#a9cbbc" stroke-width="4"/>
+    <circle cx="1750" cy="1340" r="34" fill="#e8f4ed"/><text x="1750" y="1350" text-anchor="middle" class="flow-title">4</text>
+    <text x="1750" y="1410" text-anchor="middle" class="flow-title">AI CLASSIFICATION</text>
+    <text x="1750" y="1455" text-anchor="middle" class="flow-text">Class-weighted Random Forest</text>
+    <text x="1750" y="1488" text-anchor="middle" class="flow-text">normal · risky · weaving · crash</text>
+
+    <line x1="1950" y1="1415" x2="2030" y2="1415" stroke="#299267" stroke-width="8" marker-end="url(#arrow)"/>
+    <rect x="2050" y="1285" width="300" height="260" rx="24" fill="#123d2c"/>
+    <circle cx="2200" cy="1340" r="34" fill="#ffffff"/><text x="2200" y="1350" text-anchor="middle" class="flow-title">5</text>
+    <text x="2200" y="1410" text-anchor="middle" class="flow-title white">ACTION</text>
+    <text x="2200" y="1455" text-anchor="middle" class="flow-text white">warn rider early</text>
+    <text x="2200" y="1488" text-anchor="middle" class="flow-text white">GPS SOS after crash</text>
+  </g>
+  <text x="130" y="1625" class="small-bold">Smart helmet path: Raspberry Pi / ESP32 · MPU9250 · pulse &amp; temperature sensors · GPS · GSM · buzzer · mobile app</text>
+
+  <!-- Results -->
+  <text x="86" y="1740" class="section">RESULTS</text>
+  <rect x="86" y="1773" width="2308" height="175" rx="24" fill="#e8f4ed"/>
+  <g text-anchor="middle">
+    <text x="390" y="1856" class="metric">96.3%</text><text x="390" y="1903" class="metric-label">OVERALL ACCURACY</text>
+    <line x1="680" y1="1812" x2="680" y2="1910" stroke="#b5c8be" stroke-width="3"/>
+    <text x="970" y="1856" class="metric">85.3%</text><text x="970" y="1903" class="metric-label">ACCIDENT RECALL · 64/75 DETECTED</text>
+    <line x1="1260" y1="1812" x2="1260" y2="1910" stroke="#b5c8be" stroke-width="3"/>
+    <text x="1550" y="1856" class="metric">0.6%</text><text x="1550" y="1903" class="metric-label">FALSE ALARMS · 6/1,050 NON-ACCIDENTS</text>
+    <line x1="1840" y1="1812" x2="1840" y2="1910" stroke="#b5c8be" stroke-width="3"/>
+    <text x="2130" y="1856" class="metric">&lt;10 ms</text><text x="2130" y="1903" class="metric-label">PREDICTION LATENCY</text>
+  </g>
+
+  <rect x="86" y="1985" width="1115" height="800" rx="24" fill="#ffffff" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="130" y="2045" class="body-bold">Behavior signatures learned from sensor data</text>
+  <image x="125" y="2080" width="1035" height="650" preserveAspectRatio="xMidYMid meet"
+         xlink:href="file:///media/thela-gari/NewVolume/projects/accident%20detection%20toolkit/accident-detection-toolkit/data%20analysis%20and%20model%20training/Figure9_Combined_Behavioral_Patterns_2x2.png"/>
+  <text x="130" y="2760" class="small">Normal riding is smooth; weaving oscillates; crashes create extreme impact and rotational chaos.</text>
+
+  <rect x="1279" y="1985" width="1115" height="800" rx="24" fill="#ffffff" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="1323" y="2045" class="body-bold">Random Forest confusion matrix</text>
+  <image x="1370" y="2070" width="930" height="665" preserveAspectRatio="xMidYMid meet"
+         xlink:href="file:///media/thela-gari/NewVolume/projects/accident%20detection%20toolkit/accident-detection-toolkit/data%20analysis%20and%20model%20training/Figure6_Confusion_Matrix_Random_Forest.png"/>
+  <text x="1323" y="2760" class="small">Top signals: motion smoothness, speed jerk, angular chaos, acceleration momentum and roll amplitude.</text>
+
+  <!-- Bottom -->
+  <rect x="86" y="2830" width="1115" height="435" rx="24" fill="#f7faf8" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="130" y="2900" class="section">FUTURE PLAN</text>
+  <circle cx="149" cy="2960" r="9" fill="#0c6846"/><text x="178" y="2970" class="body">Fine-tune with real motorcycle data across Bangladesh.</text>
+  <circle cx="149" cy="3020" r="9" fill="#0c6846"/><text x="178" y="3030" class="body">Release a phone-sensor app with warnings and ride logs.</text>
+  <circle cx="149" cy="3080" r="9" fill="#0c6846"/><text x="178" y="3090" class="body">Build a low-cost ESP32 / TinyML smart-helmet prototype.</text>
+  <circle cx="149" cy="3140" r="9" fill="#0c6846"/><text x="178" y="3150" class="body">Add 4G/5G alerts, SpO2 and heat-stress prevention.</text>
+  <text x="130" y="3220" class="small-bold">Goal: affordable rider intelligence that complements Bangladesh’s smart traffic infrastructure.</text>
+
+  <rect x="1279" y="2830" width="1115" height="435" rx="24" fill="#ffffff" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="1323" y="2900" class="section">IMPACT &amp; POLICY ALIGNMENT</text>
+  <text x="1323" y="2960" class="body-bold">One system, three moments of protection:</text>
+  <text x="1323" y="3005" class="body">BEFORE: detect harmful riding and warn early.</text>
+  <text x="1323" y="3050" class="body">DURING: identify impact, fall and abnormal motion.</text>
+  <text x="1323" y="3095" class="body">AFTER: send location and health context for faster help.</text>
+  <line x1="1323" y1="3130" x2="2349" y2="3130" stroke="#d7e3dc" stroke-width="3"/>
+  <text x="1323" y="3172" class="small"><tspan class="small-bold">Zia’s 19-Point themes:</tspan> self-reliance, public welfare and rural development.</text>
+  <text x="1323" y="3210" class="small"><tspan class="small-bold">BNP’s 31-Point themes:</tspan> technology-led modernization, healthcare and citizen services.</text>
+
+  <!-- Footer -->
+  <rect x="0" y="3310" width="2480" height="198" fill="#123d2c"/>
+  <text x="86" y="3364" class="small-bold white">LIVE DEMONSTRATIONS</text>
+  <text x="86" y="3405" class="small white">Data collection: https://youtu.be/xmOQkfv1RIY</text>
+  <text x="86" y="3444" class="small white">Model testing: https://youtu.be/V1cTxF-nj78</text>
+  <text x="835" y="3405" class="small white">Bike hit by car: https://youtu.be/zBwG0IW9zg4</text>
+  <text x="835" y="3444" class="small white">Object collision: https://youtu.be/RJed8cehkuU</text>
+  <text x="1630" y="3405" class="small white">Live detection: https://youtu.be/iTiT7RdYEJ0</text>
+  <text x="1630" y="3444" class="small white">Logo and final contact/QR areas intentionally left for the team.</text>
+</svg>
